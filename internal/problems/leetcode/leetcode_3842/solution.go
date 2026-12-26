@@ -5,16 +5,16 @@ package leetcode3842
 // Time Complexity: O(n)
 // Space Complexity: O(1)
 func toggleLightBulbs(bulbs []int) []int {
-	m := make([]int, 101)
+	var on [101]bool
 
 	for _, bulb := range bulbs {
-		m[bulb]++
+		on[bulb] = !on[bulb]
 	}
 
-	var res []int
+	res := make([]int, 0, min(len(bulbs), 100))
 
-	for bulb, toggle := range m {
-		if toggle%2 != 0 {
+	for bulb, isOn := range on {
+		if isOn {
 			res = append(res, bulb)
 		}
 	}
