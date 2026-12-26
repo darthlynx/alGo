@@ -2,8 +2,8 @@ package leetcode3842
 
 // https://leetcode.com/problems/toggle-light-bulbs/
 //
-// Time Complexity: O(n + m log m), where n is the length of bulbs and m is the number of unique bulbs.
-// Space Complexity: O(m), where m is the number of unique bulbs.
+// Time Complexity: O(n)
+// Space Complexity: O(1)
 func toggleLightBulbs(bulbs []int) []int {
 	m := make([]int, 101)
 
