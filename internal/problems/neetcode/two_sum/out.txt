@@ -1,0 +1,36 @@
+goos: darwin
+goarch: arm64
+pkg: github.com/darthlynx/algo/internal/problems/neetcode/two_sum
+cpu: Apple M4
+BenchmarkTwoSum/impl=lookup-10         	    3288	    324864 ns/op	  591500 B/op	      80 allocs/op
+BenchmarkTwoSum/impl=lookup-10         	    3626	    320210 ns/op	  591498 B/op	      80 allocs/op
+BenchmarkTwoSum/impl=lookup-10         	    3618	    320794 ns/op	  591497 B/op	      80 allocs/op
+BenchmarkTwoSum/impl=lookup-10         	    3666	    321320 ns/op	  591497 B/op	      80 allocs/op
+BenchmarkTwoSum/impl=lookup-10         	    3596	    321395 ns/op	  591498 B/op	      80 allocs/op
+BenchmarkTwoSum/impl=lookup-10         	    3673	    321530 ns/op	  591497 B/op	      80 allocs/op
+BenchmarkTwoSum/impl=lookup-10         	    3583	    322330 ns/op	  591497 B/op	      80 allocs/op
+BenchmarkTwoSum/impl=lookup-10         	    3606	    322927 ns/op	  591499 B/op	      80 allocs/op
+BenchmarkTwoSum/impl=lookup-10         	    3625	    323154 ns/op	  591497 B/op	      80 allocs/op
+BenchmarkTwoSum/impl=lookup-10         	    3632	    322973 ns/op	  591497 B/op	      80 allocs/op
+BenchmarkTwoSum/impl=j-10              	    3590	    324817 ns/op	  591497 B/op	      80 allocs/op
+BenchmarkTwoSum/impl=j-10              	    3579	    324460 ns/op	  591497 B/op	      80 allocs/op
+BenchmarkTwoSum/impl=j-10              	    3542	    325139 ns/op	  591497 B/op	      80 allocs/op
+BenchmarkTwoSum/impl=j-10              	    3567	    325061 ns/op	  591497 B/op	      80 allocs/op
+BenchmarkTwoSum/impl=j-10              	    3565	    325283 ns/op	  591497 B/op	      80 allocs/op
+BenchmarkTwoSum/impl=j-10              	    3609	    325911 ns/op	  591498 B/op	      80 allocs/op
+BenchmarkTwoSum/impl=j-10              	    3578	    326582 ns/op	  591497 B/op	      80 allocs/op
+BenchmarkTwoSum/impl=j-10              	    3601	    327305 ns/op	  591498 B/op	      80 allocs/op
+BenchmarkTwoSum/impl=j-10              	    3549	    327115 ns/op	  591498 B/op	      80 allocs/op
+BenchmarkTwoSum/impl=j-10              	    3548	    328941 ns/op	  591497 B/op	      80 allocs/op
+BenchmarkTwoSum/impl=3-10              	    9842	    119959 ns/op	  295568 B/op	      34 allocs/op
+BenchmarkTwoSum/impl=3-10              	    9572	    120235 ns/op	  295568 B/op	      34 allocs/op
+BenchmarkTwoSum/impl=3-10              	    9532	    120447 ns/op	  295568 B/op	      34 allocs/op
+BenchmarkTwoSum/impl=3-10              	    9493	    121055 ns/op	  295568 B/op	      34 allocs/op
+BenchmarkTwoSum/impl=3-10              	    9397	    120312 ns/op	  295568 B/op	      34 allocs/op
+BenchmarkTwoSum/impl=3-10              	    9498	    121078 ns/op	  295568 B/op	      34 allocs/op
+BenchmarkTwoSum/impl=3-10              	    9666	    123496 ns/op	  295568 B/op	      34 allocs/op
+BenchmarkTwoSum/impl=3-10              	    9492	    120686 ns/op	  295568 B/op	      34 allocs/op
+BenchmarkTwoSum/impl=3-10              	    9543	    121058 ns/op	  295568 B/op	      34 allocs/op
+BenchmarkTwoSum/impl=3-10              	    9284	    121234 ns/op	  295568 B/op	      34 allocs/op
+PASS
+ok  	github.com/darthlynx/algo/internal/problems/neetcode/two_sum	34.804s
